@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculatrice</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="calculatrice">
+    <h1>Calculatrice</h1>
+    <!-- L’écran annonce les mises à jour aux lecteurs d’écran. -->
+    <div class="ecran">
+      <div id="expression" class="expression" aria-label="Calcul"></div>
+      <output id="affichage" aria-label="Affichage de la calculatrice"
+              aria-live="polite" aria-atomic="true">0</output>
+    </div>
+    <div class="clavier" id="clavier">
+      <button type="button" class="effacer" data-touche="C" aria-label="Tout effacer">C</button>
+      <button type="button" data-touche="Retour" aria-label="Effacer le dernier caractère">⌫</button>
+      <button type="button" class="operateur" data-touche="/" aria-label="Diviser">÷</button>
+      <button type="button" class="operateur" data-touche="*" aria-label="Multiplier">×</button>
+
+      <button type="button" data-touche="7">7</button>
+      <button type="button" data-touche="8">8</button>
+      <button type="button" data-touche="9">9</button>
+      <button type="button" class="operateur" data-touche="-" aria-label="Soustraire">−</button>
+
+      <button type="button" data-touche="4">4</button>
+      <button type="button" data-touche="5">5</button>
+      <button type="button" data-touche="6">6</button>
+      <button type="button" class="operateur" data-touche="+" aria-label="Additionner">+</button>
+
+      <button type="button" data-touche="1">1</button>
+      <button type="button" data-touche="2">2</button>
+      <button type="button" data-touche="3">3</button>
+      <button type="button" class="egal" data-touche="=" aria-label="Calculer le résultat">=</button>
+
+      <button type="button" class="zero" data-touche="0">0</button>
+      <button type="button" data-touche="." aria-label="Séparateur décimal">,</button>
+    </div>
+    <p class="raccourcis">
+      <span><kbd>Entrée</kbd> Calculer</span>
+      <span><kbd>Échap</kbd> Effacer</span>
+    </p>
+  </main>
+</body>
+</html>
